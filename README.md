@@ -7,8 +7,8 @@
 
   <br/><br/>
 
-  <a href="https://mailiemtruc.site/" target="_blank"><img src="https://img.shields.io/badge/Website-mailiemtruc.site-0040ff?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
-  <a href="mailto:contact@mailiemtruc.site"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="https://mltruc.com/" target="_blank"><img src="https://img.shields.io/badge/Website-mltruc.com-0040ff?style=for-the-badge&logo=google-chrome&logoColor=white"/></a>
+  <a href="mailto:contact@mltruc.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/mailiemtruc"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
   <a href="https://www.facebook.com/m.liemtruc"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
 </div>
@@ -34,7 +34,7 @@
           <li>⚡ Fun fact: I used to run my own aquarium shop! 🐟</li>
         </ul>
         <br/>
-        <a href="https://mailiemtruc.site/#experience">
+        <a href="https://mltruc.com/#experience">
           <img src="https://img.shields.io/badge/View%20My%20CV-Click%20Here-success?style=for-the-badge&logo=read-the-docs&logoColor=white" />
         </a>
       </td>
